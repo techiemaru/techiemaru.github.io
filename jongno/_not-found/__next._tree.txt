@@ -2,4 +2,4 @@
 :HL["/jongno/_next/static/chunks/41r9ljsfebxsz.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"g4hfVc83hOltPY6ZXFwej","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"r-Q39e2mZjuJ-PYEr1oOZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
