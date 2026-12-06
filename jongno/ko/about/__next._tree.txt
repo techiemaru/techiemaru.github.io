@@ -1,7 +1,7 @@
-:HL["/jongno/_next/static/chunks/2veccd5025f8b.css","style"]
+:HL["/jongno/_next/static/chunks/0nchfsjo05otx.css","style"]
 :HL["/jongno/_next/static/chunks/41r9ljsfebxsz.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"about","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"r-Q39e2mZjuJ-PYEr1oOZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Iuj79vOBWulqis39BiDFK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
